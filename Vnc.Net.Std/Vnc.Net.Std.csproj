@@ -2,7 +2,34 @@
 
   <PropertyGroup>
     <TargetFramework>netstandard2.0</TargetFramework>
+    <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
+	  <PackageId>Vnc.Net.Std</PackageId>
+	  <Version>1.0.1</Version>
+	  <Authors>Grey.Jia</Authors>
+	  <Product>Vnc.Net.Std VNC Client Library</Product>
+	  <Description>
+		  一个基于 .NET Standard 2.0 的高性能 VNC 客户端库。
+
+		  主要特性：
+		  - 基于 System.IO.Pipelines 构建，提供高效的异步 I/O 处理。
+		  - 支持 RFB 3.8 协议标准。
+		  - 支持 VNC 身份验证 (VncAuthentication) 及无密码连接。
+		  - 支持 ZRLE 和 Raw 编码格式。
+		  - 提供完整的鼠标 (PointerEvent) 和键盘 (KeyEvent) 输入控制。
+		  - 易于集成的事件驱动架构 (IVncHandler)。
+	  </Description>
+	  <PackageTags>vnc;rfb;remote-desktop;client;tcp;pipelines;netstandard;zrle;async</PackageTags>
+	  <PackageLicenseExpression>MIT</PackageLicenseExpression>
+	  <PackageIcon>greynuget.png</PackageIcon>
+	  <PackAsTool>True</PackAsTool>
   </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="C:\Users\Grey\Desktop\greynuget.png">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+  </ItemGroup>
 	
   <ItemGroup>
     <PackageReference Include="System.IO.Pipelines" Version="4.6.0" />
